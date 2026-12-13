@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "940147279372",
+    "project_id": "gen-lang-client-0334014806",
+    "storage_bucket": "gen-lang-client-0334014806.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:940147279372:android:00e254070db52700ccd029",
+        "android_client_info": {
+          "package_name": "com.screenassistant.gemini"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBhpWqqrdkr5_R_38U-qEmCpXbff_ofwFw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

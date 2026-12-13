@@ -1,0 +1,6 @@
+{
+  "name": "Gemini Screen Assistant",
+  "description": "Backend-less native Android floating voice AI assistant with MediaProjection screen understanding, Gemini Live API voice streaming, and local Room history.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
